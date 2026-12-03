@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EcoDecisiones</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Serif+4:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Secciones">
+<a href="#sinopsis">Sinopsis</a><a href="#problema">Problemática</a><a href="#objetivos">Objetivos</a><a href="#publico">Público</a><a href="#libro">Libro de producción</a><a href="#piezas">Piezas gráficas</a><a href="#sistema">Sistema</a><a href="#validacion">Validación</a><a href="#recursos">Recursos</a><a href="#creditos">Créditos</a><a href="#jugar">Jugar</a>
+</nav>
+
+<header class="hero"><div>
+<h1>EcoDecisiones</h1>
+<p>Un videojuego en un entorno natural donde cada decisión y cada residuo recogido cambia el lugar que habitas.</p>
+<a class="btn" href="#jugar">Jugar ahora</a>
+</div></header>
+
+<main>
+<section id="sinopsis">
+<h2>Sinopsis</h2>
+<p>Llegas a un entorno natural afectado por residuos sólidos. Exploras el escenario, encuentras los residuos dispersos y los recoges con la tecla E. Cada residuo recogido actualiza el progreso de limpieza, y al terminar recibes un mensaje que refuerza el cuidado del ambiente.</p>
+<p>EcoDecisiones es un videojuego educativo desarrollado en Unity 6 y publicado en WebGL, para reflexionar sobre cómo nuestras decisiones cotidianas afectan los ecosistemas.</p>
+</section>
+
+<section id="problema">
+<h2>Problemática abordada</h2>
+<p>La disposición inadecuada de residuos sólidos contamina ecosistemas naturales y afecta a las comunidades que viven en ellos. Muchas personas conocen el problema, pero no siempre reflexionan sobre el efecto de sus decisiones cotidianas.</p>
+<p>En Colombia, durante 2024 se dispusieron 12.149.386 toneladas de residuos sólidos, un 2,93 % más que el año anterior. Aunque la mayoría llegó a sitios autorizados, el 2,21 % se depositó en lugares no autorizados, con impactos en el ambiente y la salud pública.</p>
+<p>Los videojuegos educativos permiten experimentar de forma práctica las consecuencias de las acciones ambientales.</p>
+</section>
+
+<section id="objetivos">
+<h2>Objetivos</h2>
+<h3>General</h3>
+<p>Desarrollar un prototipo multimedia interactivo que sensibilice a los jugadores sobre el cuidado del medio ambiente a través de decisiones y acciones dentro de un entorno natural.</p>
+<h3>Específicos</h3>
+<ul>
+<li>Diseñar una experiencia interactiva clara, accesible e intuitiva.</li>
+<li>Implementar la mecánica de recolección de residuos con retroalimentación visible para el jugador.</li>
+<li>Validar el prototipo con usuarios y aplicar mejoras a partir de sus comentarios.</li>
+<li>Publicar la versión final en WebGL y documentar el proceso.</li>
+</ul>
+</section>
+
+<section id="publico">
+<h2>Público objetivo</h2>
+<p>Jóvenes y estudiantes de educación secundaria y superior, con conocimientos básicos de entornos digitales y videojuegos, interesados en fortalecer su conciencia ambiental mediante experiencias interactivas.</p>
+</section>
+
+<section id="libro">
+<h2>Libro de producción</h2>
+<p>Reúne la planeación de recursos, mecánicas y narrativa de la experiencia, elaborada en las fases 1 y 2 del proyecto.</p>
+<p><a href="https://unadvirtualedu-my.sharepoint.com/:f:/g/personal/yconatrah_unadvirtual_edu_co/IgBayvxt8q37RJQrSBlDnOzlAfqdZwBMJVEZYtiOSkANhlY?e=7WQBsv" target="_blank">Libro de producción</a></p>
+<h3>Proceso de desarrollo</h3>
+<div class="tw"><table>
+<tr><th>Fase</th><th>Resultado</th></tr>
+<tr><td>1 y 2</td><td>Investigación, idea, público, objetivos y libro de producción.</td></tr>
+<tr><td>3</td><td>Primer prototipo en Unity 6 publicado en WebGL.</td></tr>
+<tr><td>4</td><td>Pruebas con usuarios y ajustes de interfaz e instrucciones.</td></tr>
+<tr><td>5</td><td>Versión final, sitio web, video y documento técnico.</td></tr>
+</table></div>
+</section>
+
+<section id="piezas">
+<h2>Piezas gráficas</h2>
+<div class="box"><img src="/EcoDesicionesweb/Imagenes/Designer.png" alt="Logo"></div>
+<div class="box"><img src="/EcoDesicionesweb/Imagenes/Captura de pantalla 2026-11-12 135940.png" alt="Imagen del Juego"> </div>
+</section>
+
+<section id="sistema">
+<h2>Descripción del sistema interactivo</h2>
+<p>Aplicación 3D hecha con Unity 6 y exportada a WebGL: se juega en el navegador, sin instalar nada.</p>
+<h3>Cómo se juega</h3>
+<ol>
+<li>Llegas a un entorno natural afectado por residuos.</li>
+<li>Exploras el escenario e identificas los residuos.</li>
+<li>Te acercas a uno y aparece la indicación de usar la tecla E.</li>
+<li>Al presionar E, el residuo desaparece, recibes un mensaje de confirmación y se actualiza el progreso.</li>
+<li>Continúas hasta limpiar todos los residuos.</li>
+<li>Un mensaje final reconoce tu participación.</li>
+</ol>
+<h3>Controles</h3>
+<div class="tw"><table>
+<tr><th>Tecla</th><th>Función</th></tr>
+<tr><td>W, A, S, D</td><td>Avanzar, desplazarse a la izquierda, retroceder y desplazarse a la derecha</td></tr>
+<tr><td>Mouse</td><td>Orientar la cámara</td></tr>
+<tr><td>E</td><td>Recoger residuos e interactuar</td></tr>
+<tr><td>Esc</td><td>Pausar o salir</td></tr>
+</table></div>
+<h3>Arquitectura</h3>
+<p>Escena 3D, lógica de juego en C#, interfaz de usuario, audio ambiental y despliegue WebGL en Unity Play.</p>
+<p>Documento técnico completo: <a href="https://unadvirtualedu-my.sharepoint.com/:b:/g/personal/yconatrah_unadvirtual_edu_co/IQB2O2A_Ok6oT6AczycWWmGgAb-H5U63LkrqSwPol0evyT4?e=5Xbc2M">Enlace al documento técnico</a></p>
+</section>
+
+<section id="validacion">
+<h2>Validación y mejoras</h2>
+<p>Se validó con observación directa y un formulario. Los participantes calificaron la navegación como fácil, comprendieron el propósito del juego, lo calificaron con cinco estrellas y valoraron el entorno visual y el audio.</p>
+<div class="tw"><table>
+<tr><th>Problema</th><th>Mejora aplicada</th></tr>
+<tr><td>Tamaño de los textos</td><td>Fuente más grande en textos e instrucciones.</td></tr>
+<tr><td>Instrucción para recoger residuos poco visible</td><td>Mejor presentación del mensaje de la tecla E.</td></tr>
+<tr><td>Falta de claridad en las acciones</td><td>Más indicaciones sobre controles y objetivos.</td></tr>
+</table></div>
+<p><a href="https://docs.google.com/spreadsheets/d/1D4fSXpNOEariF1KCJpMauf2rBzDh-66mj4k1vGG5fMM/edit?usp=sharing" target="_blank" rel="noopener">Ver resultados del formulario</a></p>
+</section>
+
+<section id="recursos">
+<h2>Recursos utilizados</h2>
+<ul>
+<li>Unity 6: motor de desarrollo, escena, interfaz y exportación WebGL.</li>
+<li>Visual Studio: programación de scripts en C#.</li>
+<li>Unity Play: publicación del prototipo.</li>
+<li>Nature Starter (INNERVERSE): vegetación, árboles, terreno y elementos naturales.</li>
+<li>WasteOvergrowth - Comprehensive Trash and Waste Pack: modelos 3D de residuos.</li>
+<li>Formularios de Google: validación con usuarios.</li>
+<li>Canva e InShot: piezas gráficas y video.</li>
+</ul>
+</section>
+
+<section id="creditos">
+<h2>Créditos y referencias</h2>
+<p><strong>Autora:</strong> Camila Onatra, grupo 49. Curso Proyecto de Ingeniería I - TIC, Universidad Nacional Abierta y a Distancia. Tutor: Wilder Bolaños Gómez.</p>
+<ul>
+<li>INNERVERSE. (s. f.). <em>Nature Starter</em> [Asset para Unity]. Unity Asset Store. https://assetstore.unity.com</li>
+<li>[COMPLETAR: autor del pack WasteOvergrowth]. (s. f.). <em>WasteOvergrowth - Comprehensive Trash and Waste Pack</em> [Asset para Unity]. Unity Asset Store.</li>
+<li>Unity Technologies. (s. f.). <em>Unity Documentation</em>. https://docs.unity3d.com</li>
+<li>Unity Technologies. (s. f.). <em>WebGL Player</em>. https://docs.unity3d.com/Manual/webgl.html</li>
+<li>[COMPLETAR: fuente de las cifras de residuos en Colombia, 2024]</li>
+</ul>
+</section>
+
+<section id="jugar" style="border-bottom:0">
+<h2>Acceso al prototipo WebGL</h2>
+<div class="play">
+<p>Se juega en el navegador, mejor desde un computador con teclado y mouse.</p>
+<a class="btn" href="https://play.unity.com/api/v1/games/game/04bda9f7-1092-4991-987a-a49bc0a2f211/build/latest/frame" target="_blank" rel="noopener">Jugar EcoDecisiones</a>
+</div>
+<p><a href="https://unadvirtualedu-my.sharepoint.com/:v:/g/personal/yconatrah_unadvirtual_edu_co/IQDYYRT1k4bHQb5QjFaUEvswAVLwJOFVrv785U55AqzSTTk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wnZAiC">enlace al video de presentación</a></p>
+</section>
+</main>
+<footer>EcoDecisiones, diciembre de 2026. Proyecto académico UNAD.</footer>
+</body>
+</html>
