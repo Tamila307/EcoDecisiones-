@@ -1,0 +1,37 @@
+:root{--bg:#f3f6ec;--ink:#1d2b1f;--muted:#4d5f4f;--moss:#2f5d3a;--lime:#c6e36b;--soil:#7a5a3a;--card:#e4ebd5;--line:#b9c6a6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141d16;--ink:#e6efdc;--muted:#a9bba8;--moss:#8cc27a;--lime:#c6e36b;--soil:#c9a47a;--card:#1f2c22;--line:#34493a}}
+:root[data-theme="dark"]{--bg:#141d16;--ink:#e6efdc;--muted:#a9bba8;--moss:#8cc27a;--lime:#c6e36b;--soil:#c9a47a;--card:#1f2c22;--line:#34493a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3,nav{font-family:"Bricolage Grotesque","Segoe UI",Arial,sans-serif}
+a{color:var(--moss)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap;padding:1rem 1.5rem;border-bottom:1px solid var(--line);font-size:.95rem}
+nav a{text-decoration:none;color:var(--ink)}
+nav a:hover{text-decoration:underline}
+.hero{background:var(--moss);color:#f3f6ec;padding:5rem 1.5rem 4.5rem}
+.hero div,main section{max-width:760px;margin:0 auto}
+.hero h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1;margin:0 0 1rem;font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:34em;margin:0 0 2rem;font-size:1.2rem}
+.btn{display:inline-block;background:var(--lime);color:#1d2b1f;font:800 1.1rem "Bricolage Grotesque",Arial,sans-serif;padding:.9rem 1.6rem;border-radius:999px;text-decoration:none}
+.btn:hover{background:#d8f08a}
+main{padding:0 1.5rem}
+main section{padding:3rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.9rem;margin:0 0 1rem;font-weight:800;color:var(--moss)}
+h3{margin:1.2rem 0 .3rem;font-size:1.15rem}
+ul,ol{padding-left:1.2rem}
+li{margin:.3rem 0}
+.box{background:var(--card);border:2px dashed var(--line);border-radius:6px;padding:2.2rem 1rem;text-align:center;color:var(--muted);margin:1rem 0}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soil)}
+.play{background:var(--card);border-radius:10px;padding:1.6rem;text-align:center}
+footer{padding:2rem 1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+.box img{
+    max-width:100%;
+    height:auto;
+    border-radius:6px
+}
